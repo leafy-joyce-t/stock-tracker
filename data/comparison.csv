@@ -1,6 +1,6 @@
 ticker,our_pe,our_roe,our_margin,score,rating,finviz_pe,finviz_roe,finviz_margin,finviz_de,macrotrends_pe
 GOOGL,12.12,0.3183,0.8132,90,STRONG BUY,N/A,N/A,N/A,N/A,N/A
-NVDA,25.25,0.7633,1.9218,73,STRONG BUY,N/A,N/A,N/A,N/A,N/A
+NVDA,25.1,0.7633,1.9218,73,STRONG BUY,N/A,N/A,N/A,N/A,N/A
 MSFT,24.52,0.3023,1.2573,72,STRONG BUY,N/A,N/A,N/A,N/A,N/A
 META,23.78,0.2783,1.6713,72,STRONG BUY,N/A,N/A,N/A,N/A,N/A
 LYFT,2.02,0.8688,0.7691,70,STRONG BUY,N/A,N/A,N/A,N/A,N/A
